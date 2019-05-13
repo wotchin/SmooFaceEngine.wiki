@@ -5,5 +5,5 @@ SmooFace提供了One-shot训练能力，可以采用ResNet、MobileNet等作为�
 # 详细技术原理
 请参考出版物[《Python人脸识别：从入门到工程实践》](https://item.jd.com/12593612.html)
 
-# 勘误贴
+# 勘误帖
 [出版物勘误请见此处](https://github.com/wotchin/SmooFaceEngine/wiki/errata)
