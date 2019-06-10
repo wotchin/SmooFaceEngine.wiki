@@ -1,2 +1,3 @@
 1. P19: 公式错误。2范数公式中缺少平方根，应该改作如 6) 中p范数的形式（将p替换成2）
-2. P47: 图示错误。图3-8中5*5方格中第2行第2列中的数值3应该改作2,感谢 [SangYC 的反馈](https://github.com/wotchin/SmooFaceEngine/issues/2)
+2. P47: 图示错误。图3-8中5*5方格中第2行第2列中的数值3应该改作2,感谢 [@SangYC 的反馈](https://github.com/wotchin/SmooFaceEngine/issues/2)
+3. P27: 公式书写错误。原文是“我们注意到，最大化1/||w||2与最小化1/(2||w||2)是等价的”，应该将1/(2||w||2)中的||w||2写到分子的位置上。感谢[@CWBARSA的反馈](https://github.com/wotchin/SmooFaceEngine/issues/4)
