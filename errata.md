@@ -3,3 +3,4 @@
 3. P27: 公式书写错误。原文是“我们注意到，最大化1/||w||2与最小化1/(2||w||2)是等价的”，应该将1/(2||w||2)中的||w||2写到分子的位置上。感谢[@CWBARSA的反馈](https://github.com/wotchin/SmooFaceEngine/issues/4)
 4. P110: 描述错误。分类类别Ｃ应该为４，书中写为３. 感谢[@lansexinhu的反馈](https://github.com/wotchin/SmooFaceEngine/issues/6)
 5. 代码清单4-15: 最后一行代码的变量名写错，应为 cv2.imwrite('dst.jpg', rotated_img)
+6. 代码清单5-5：model.layer[output_layer]应该改成model.layer[output_layer_index]与参数列表一致。感谢 [@btlgrm的反馈](https://github.com/wotchin/SmooFaceEngine/issues/13)
