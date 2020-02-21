@@ -4,3 +4,4 @@
 4. P110: 描述错误。分类类别Ｃ应该为４，书中写为３. 感谢[@lansexinhu的反馈](https://github.com/wotchin/SmooFaceEngine/issues/6)
 5. 代码清单4-15: 最后一行代码的变量名写错，应为 cv2.imwrite('dst.jpg', rotated_img)
 6. 代码清单5-5：model.layer[output_layer]应该改成model.layer[output_layer_index]与参数列表一致。感谢 [@btlgrm的反馈](https://github.com/wotchin/SmooFaceEngine/issues/13); 本页下面：载入模型文件时，调用函数 get_feature_function()时，参数应为 output_layer_index=7, 而非output_layer. 感谢[@AIWeiJT 的反馈](https://github.com/wotchin/SmooFaceEngine/issues/15)
+7. P26: 支持向量机的公式错误。应为∨yi = -1. 详见[ISSUE16](https://github.com/wotchin/SmooFaceEngine/issues/16), 感谢 @chaotianjiao 的反馈.
